@@ -1,5 +1,15 @@
-This repository contains the tools that we provided to support developers for creating Functions-Specific Managers (FSMs) and Service-Specific Managers (SSMs). FSMs and SSMs are container-based programmes, implemented by network service developers, aiming at improving the programmability of the lifecycle management of Virtualized Network Functions (VNFs) and network services, respectively.
+This repository contains the tools that we provided to support developers for creating Functions-Specific Managers (FSMs) and Service-Specific Managers (SSMs). FSMs and SSMs are container-based programmes, implemented by network service developers, aiming at improving the programmability of the lifecycle management of Virtualized Network Functions (VNFs) and Network Services (NSs), respectively. Typical examples for such specific managers are custom service scaling and placement algorithms which place VNFs near to the users and automatically adapt the deployment to the current workload. Using these managers, the SONATA platform offers a novel level of flexibility to network function/service developers by adding programmability directly to the management and orchestration system. The following figure shows parts of SONATA MANO framework which interact with FSMs/SSMs component.
 
 ![FSMs/SSMs position in MANO framework](https://github.com/sonata-nfv/son-sm/wiki/images/SSM&SMR.png)
 
-FSM/SSM supporting tools include an FSM/SSM template and some examples. The template provides a naming pattern for FSMs/SSMs and takes care of their registration into the service platform. FSM/SSM examples, on the other hand, show developers how to use the template and provide some functionalities such as fetching the monitoring data from the Service Platform's monitoring plugin, (re)configuring VNFs, and service placement.
+FSM/SSM supporting tools and examples include the following: 
+
+* Template
+
+* Dumb FSM and SSM examples
+
+* Configuration example
+
+* Monitoring example
+
+* Placement example
