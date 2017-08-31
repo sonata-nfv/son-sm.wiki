@@ -4,15 +4,11 @@ This repository contains the tools that we provided to support developers for cr
 
 FSM/SSM supporting tools and examples include the following: 
 
-* Template
-
-* Dumb FSM and SSM examples
-
-* Configuration example
-
-* Monitoring example
-
-* Placement example
+2. [[Template|https://github.com/sonata-nfv/son-sm/wiki/Specific-Manager-Template]]
+3. [[Configuration example|https://github.com/sonata-nfv/son-sm/wiki/Configuration-FSM]]
+4. [[Placement example|https://github.com/sonata-nfv/son-sm/wiki/Placement-SSM]]
+5. [[Monitoring example|https://github.com/sonata-nfv/son-sm/wiki/Monitoring-SSM]]
+6. [[Dumb FSM and SSM examples|https://github.com/sonata-nfv/son-sm/wiki/Dumb-FSM-and-SSM]]
 
 More details about SSMs and FSMs are available on the following link:
 
