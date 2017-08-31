@@ -22,5 +22,7 @@ The registration procedure consists of two steps including collecting the metada
 The Template also provides a naming pattern that helps developers to provide meaningful and unique names for FSMs/SSMs in order to avoid name collision in the Service Platform. The pattern contains multiple metadata that is combined to create the FSM/SSM unique names.
 
 The SSM and FSM names are a combination of the following items, respectively:
+
 SSM name: son, `[specific_manger_type]`,`[ service_name]`,`[ specific_manager_name]`, `[ id_number]`
+
 FSM name: son, `[ specific_manger_type]`,`[ service_name]`,`[function_name]`,`[specific_manager_name]`, `[id_number]`
