@@ -14,8 +14,10 @@ The registration procedure consists of two steps including collecting the metada
 | version | version of the FSM/SSM|    FSMs/SSMs | Developer |
 | description      | the FSM/SSM description	FSMs/SSMs | FSMs/SSMs | Developer |
 | uuid      | the FSM/SSM unique identifier      |   FSMs/SSMs | SMR |
-| sfuuid | the unique identifier of service/VNF that the FSM/SSM belongs to|    FSMs/SSMs | FLM/SLM |
-| update_version | needs the be populated by true if the FSM/SSM is an updated version of existing FSM/SSM|    FSMs/SSMs | Developer |
+| sfuuid | the unique identifier of service/VNF that the FSM/SSM belongs to|FSMs/SSMs|FLM/SLM|
+| update_version | needs the be populated by true if the FSM/SSM is an updated version of existing FSM/SSM|FSMs/SSMs | Developer |
+
+The actual registration process happens during the FSM/SSM instantiations. Once the FSM/SSM container is started, the template comes into play and sends all the metadata provided by the developers to the SMR through the message broker. The SMR receives the metadata, generates a unique identifier for FSM/SSM and store a record of it. If no error happens during the registration, SMR sends a Registration_OK response to the FSM/SSM template and the template, then, triggers the actual function of the FSM/SSM. The registration workflow is depicted in the following figure.
 
 ### Naming Pattern:
 
@@ -23,6 +25,23 @@ The Template also provides a naming pattern that helps developers to provide mea
 
 The SSM and FSM names are a combination of the following items, respectively:
 
-SSM name: son, `[specific_manger_type]`,`[ service_name]`,`[ specific_manager_name]`, `[ id_number]`
+##### SSM name:
 
-FSM name: son, `[ specific_manger_type]`,`[ service_name]`,`[function_name]`,`[specific_manager_name]`, `[id_number]`
+* son, `[specific_manger_type]`, `[service_name]`, `[specific_manager_name]`, `[id_number]`
+
+##### FSM name:
+
+* son, `[specific_manger_type]`, `[service_name]`, `[function_name]`, `[specific_manager_name]`, `[id_number]`
+
+Note that, the name provided by the template should be included in the NSD/VNFD as the FSM/SSM id. The following example shows how FSM names are embedded into a VNFD.
+
+```
+function_specific_managers:
+  - id: "sonfsmservice1firewallplacement1"
+    description: "placement FSM for firrewall"
+    image: "hadik3r/sonfsmservice1firewallplacement1"
+
+  - id: "sonfsmservice1firewallscaling1"
+    description: "scaling FSM for firrewall"
+    image: "hadik3r/sonfsmservice1firewallscaling1"
+```
