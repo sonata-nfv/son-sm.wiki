@@ -13,3 +13,7 @@ FSM/SSM supporting tools and examples include the following:
 * Monitoring example
 
 * Placement example
+
+More details about SSMs and FSMs are available on the following link:
+
+* [SONATA: Service Programming and Orchestration for Virtualized Software Networks](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7962785)
