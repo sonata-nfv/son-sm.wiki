@@ -8,5 +8,5 @@ Here we document tools and examples that are provided in this repository to supp
 2. [[Specific Manager Template|https://github.com/sonata-nfv/son-sm/wiki/Specific-Manager-Template]]
 3. [[Configuration FSM|https://github.com/sonata-nfv/son-sm/wiki/Configuration-FSM]]
 4. [[Placement SSM|https://github.com/sonata-nfv/son-sm/wiki/Placement-SSM]]
-5. [[Monitoring FSM|https://github.com/sonata-nfv/son-sm/wiki/Monitoring-SSM]]
+5. [[Monitoring FSM|https://github.com/sonata-nfv/son-sm/wiki/Monitoring-FSM]]
 6. [[Dumb FSM and SSM|https://github.com/sonata-nfv/son-sm/wiki/Dumb-FSM-and-SSM]]
