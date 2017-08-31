@@ -1,1 +1,3 @@
-Introduction
+This repository contains the tools that we provided to support developers for creating Functions-Specific Managers (FSMs) and Service-Specific Managers (SSMs). FSMs and SSMs are container-based programmes, implemented by network service developers, aiming at improving the programmability of the lifecycle management of Virtualized Network Functions (VNFs) and network services, respectively.
+
+FSM/SSM supporting tools include an FSM/SSM template and some examples. The template provides a naming pattern for FSMs/SSMs and takes care of their registration into the service platform. FSM/SSM examples, on the other hand, show developers how to use the template and provide some functionalities such as fetching the monitoring data from the Service Platform's monitoring plugin, (re)configuring VNFs, and service placement.
