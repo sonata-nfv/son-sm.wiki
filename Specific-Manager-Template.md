@@ -8,7 +8,7 @@ The registration procedure consists of two steps including collecting the metada
 | ----------------|:---------------------:| -------------:|-----------|
 | specific_manager_type      | the FSM/SSM type which could be either fsm or ssm. | FSMs/SSMs | Developer |
 | service_name      | the name of the service that the FSM/SSM belongs to      |   FSMs/SSMs | Developer |
-| function_name | the name of the VNF that the fsm belongs to      |    FSMs/SSMs | Developer |
+| function_name | the name of the VNF that the fsm belongs to      |    FSMs | Developer |
 | specific_manager_name      | the actual fsm/ssm name (e.g., placement, scaling) | FSMs/SSMs | Developer |
 | id_number    | an id number to differentiate FSMs/SSMs developed for the same purpose|   FSMs/SSMs | Developer |
 | version | version of the FSM/SSM|    FSMs/SSMs | Developer |
