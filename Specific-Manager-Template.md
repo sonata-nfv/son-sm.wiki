@@ -5,7 +5,7 @@ FSMs/SSMs are Service Platform's external plugins implemented by developers that
 The registration procedure consists of two steps including collecting the metadata during the FSM/SSM implementation and forwarding them to the SMR during the FSM/SSM instantiation. The following table includes the required metadata and a short explanation of them.
 
 | Metadata        | Description           | Required for  |Provided by|
-| ------------- |:-------------:| -----:|
+| ----------------|:---------------------:| -------------:|-----------|
 | specific_manager_type      | the FSM/SSM type which could be either fsm or ssm. | FSMs/SSMs | Developer |
 | service_name      | the name of the service that the FSM/SSM belongs to      |   FSMs/SSMs | Developer |
 | function_name | the name of the VNF that the fsm belongs to      |    FSMs/SSMs | Developer |
