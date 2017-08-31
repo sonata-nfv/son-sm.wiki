@@ -2,6 +2,6 @@ The placement SSM, besides using the template for registration, subscribes to th
 
 ![Placement SSM workflow](https://github.com/sonata-nfv/son-sm/wiki/images/placement.png)
 
-Please refer to the following link for more information about the building and running the placement FSM:
+Please refer to the following link for more information about the building and running the placement SSM:
 
 [Building and running the placement example](https://github.com/sonata-nfv/son-sm/tree/master/son-fsm-examples/placement)
