@@ -1,0 +1,1 @@
+These examples show how the developer can use the FSM/SSM template. It provides the FSM/SSM metadata and uses the template for registration. Developers can use this example to create any SSM/FSM by overwriting the on_registration_ok function of this example.
