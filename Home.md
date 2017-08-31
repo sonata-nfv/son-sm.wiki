@@ -5,6 +5,6 @@ Here we document tools and examples that are provided in this repository to supp
 # Documents
 
 1. [[Introdoction|https://github.com/sonata-nfv/son-sm/wiki/Introduction]]
-2. [[Architecture|https://github.com/sonata-nfv/son-sm/wiki/Arcitecture]]
+2. [[Specific Manager Templat|https://github.com/sonata-nfv/son-sm/wiki/Specific-Manager-Template]]
 3. [[Usage|https://github.com/sonata-nfv/son-sm/wiki/Usage]]
 4. [[Build and Installation|https://github.com/sonata-nfv/son-sm/wiki/Build-and-Installation]]
