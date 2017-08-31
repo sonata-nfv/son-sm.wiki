@@ -25,4 +25,4 @@ The SSM and FSM names are a combination of the following items, respectively:
 
 SSM name: son, `[specific_manger_type]`,`[ service_name]`,`[ specific_manager_name]`, `[ id_number]`
 
-FSM name: son, `[ specific_manger_type]`,`[ service_name]`,`[function_name]`,`[specific_manager_name]`, `[id_number]`.small { font-size: 70% }
+FSM name: son, `[ specific_manger_type]`,`[ service_name]`,`[function_name]`,`[specific_manager_name]`, `[id_number]`
