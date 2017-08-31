@@ -4,4 +4,4 @@ The placement SSM, besides using the template for registration, subscribes to th
 
 Please refer to the following link for more information about the building and running the placement FSM:
 
-[Building and running the configuration example](https://github.com/sonata-nfv/son-sm/tree/master/son-fsm-examples/placement)
+[Building and running the placement example](https://github.com/sonata-nfv/son-sm/tree/master/son-fsm-examples/placement)
