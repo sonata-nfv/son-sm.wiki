@@ -19,6 +19,7 @@ The registration procedure consists of two steps including collecting the metada
 
 The actual registration process happens during the FSM/SSM instantiations. Once the FSM/SSM container is started, the template comes into play and sends all the metadata provided by the developers to the SMR through the message broker. The SMR receives the metadata, generates a unique identifier for FSM/SSM and store a record of it. If no error happens during the registration, SMR sends a Registration_OK response to the FSM/SSM template and the template, then, triggers the actual function of the FSM/SSM. The registration workflow is depicted in the following figure.
 
+![SSM/FSM registration workflow](https://github.com/sonata-nfv/son-sm/wiki/images/registration.png)
 ### Naming Pattern:
 
 The Template also provides a naming pattern that helps developers to provide meaningful and unique names for FSMs/SSMs in order to avoid name collision in the Service Platform. The pattern contains multiple metadata that is combined to create the FSM/SSM unique names.
