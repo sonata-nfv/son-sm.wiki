@@ -10,4 +10,4 @@ Here we document tools and examples that are provided in this repository to supp
 4. [[Placement SSM|https://github.com/sonata-nfv/son-sm/wiki/Placement-SSM]]
 5. [[Monitoring FSM|https://github.com/sonata-nfv/son-sm/wiki/Monitoring-FSM]]
 6. [[Dumb FSM and SSM|https://github.com/sonata-nfv/son-sm/wiki/Dumb-FSM-and-SSM]]
-7. [[Usage|https://github.com/sonata-nfv/son-sm/wiki/Dumb-FSM-and-SSM]]
+7. [[Usage|https://github.com/sonata-nfv/son-sm/wiki/Usage]]
